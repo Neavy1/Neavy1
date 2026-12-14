@@ -5,6 +5,7 @@
   <p><b>Software engineer.</b> I build intelligent systems, automate processes and turn operational problems into software.</p>
 
   <a href="https://neavy1.github.io/"><img src="https://img.shields.io/badge/Portfolio-neavy1.github.io-FFC145?style=for-the-badge&labelColor=0A0F1E" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/jose-salazar-montoya-0a7930158/"><img src="https://img.shields.io/badge/LinkedIn-José%20Salazar-2EC4B6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0F1E" alt="LinkedIn"></a>
   <a href="mailto:neabyop@gmail.com"><img src="https://img.shields.io/badge/Email-neabyop%40gmail.com-FF6B57?style=for-the-badge&labelColor=0A0F1E" alt="Email"></a>
 </div>
 
