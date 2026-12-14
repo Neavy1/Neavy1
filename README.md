@@ -31,6 +31,7 @@
 
 | Project | What it does |
 |---|---|
+| [**MiIA**](https://github.com/Neavy1/miia-assistant) | My personal AI agent, used every day: memory in Git, guards enforced in code, scheduled routines and local voice. Showcase (the real repo is private). |
 | [**Portfolio**](https://github.com/Neavy1/Neavy1.github.io) | My site as a night-to-dawn journey: 3D globe, animated project previews, no frameworks. [Live ↗](https://neavy1.github.io/) |
 | [**RTTS**](https://github.com/Neavy1/RTTS) | Android app that transcribes speech on the device, no cloud and no GPU. Kotlin. |
 | [**GestionQS**](https://github.com/Neavy1/GestionQS) | Multi-company inventory platform: items, stock and low-stock alerts in one place. |
