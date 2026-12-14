@@ -36,7 +36,8 @@
 | [**GestionQS**](https://github.com/Neavy1/GestionQS) | Multi-company inventory platform: items, stock and low-stock alerts in one place. |
 | [**InfinitoPolla**](https://github.com/Neavy1/InfinitoPolla) | World Cup prediction game built for a clothing brand: customers play, score points and talk about the brand. |
 
-## GitHub stats
+## Activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=Neavy1&show_icons=true&hide_border=true&bg_color=0A0F1E&title_color=FFC145&icon_color=2EC4B6&text_color=F4EFE6" alt="GitHub stats" height="165">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neavy1&layout=compact&hide_border=true&bg_color=0A0F1E&title_color=FFC145&text_color=F4EFE6" alt="Top languages" height="165">
+<img src="https://streak-stats.demolab.com?user=Neavy1&hide_border=true&background=0A0F1E&ring=FFC145&fire=FF6B57&currDate=F4EFE6&sideNums=F4EFE6&sideLabels=A9B0C7&dates=A9B0C7&currStreakNum=2EC4B6&currStreakLabel=FFC145" alt="Contribution streak">
+
+<sub>Most of my day-to-day work lives in private repositories; the contribution graph and streak include it.</sub>
