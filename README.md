@@ -4,6 +4,7 @@
   <h1>Hi, I'm José Alejandro Salazar 👋</h1>
   <p><b>Software engineer.</b> I build intelligent systems, automate processes and turn operational problems into software.</p>
 
+  <a href="./cv/Resume_Jose_Alejandro_Salazar_EN.pdf"><img src="https://img.shields.io/badge/Resume-PDF-B388EB?style=for-the-badge&labelColor=0A0F1E" alt="Resume"></a>
   <a href="https://neavy1.github.io/"><img src="https://img.shields.io/badge/Portfolio-neavy1.github.io-FFC145?style=for-the-badge&labelColor=0A0F1E" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/jose-salazar-montoya-0a7930158/"><img src="https://img.shields.io/badge/LinkedIn-José%20Salazar-2EC4B6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0F1E" alt="LinkedIn"></a>
   <a href="mailto:neabyop@gmail.com"><img src="https://img.shields.io/badge/Email-neabyop%40gmail.com-FF6B57?style=for-the-badge&labelColor=0A0F1E" alt="Email"></a>
@@ -16,6 +17,13 @@
 - 🧪 I'm automating QA for a business ERP: test plans, browser checks against staging and evidence for every change.
 - 🅰️ I work on large Angular front ends (AngularJS → Angular migration) for a SaaS product used by small businesses.
 - 🎓 Systems Engineering, class of 2026. Spanish (native) · English (B2).
+
+## Resume
+
+| | |
+|---|---|
+| 🇬🇧 **English** | [Resume_Jose_Alejandro_Salazar_EN.pdf](./cv/Resume_Jose_Alejandro_Salazar_EN.pdf) |
+| 🇪🇸 **Español** | [CV_Jose_Alejandro_Salazar_ES.pdf](./cv/CV_Jose_Alejandro_Salazar_ES.pdf) |
 
 ## How I work
 
