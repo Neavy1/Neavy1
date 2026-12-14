@@ -1,0 +1,41 @@
+<div align="center">
+  <img src="./banner.svg" alt="José Alejandro Salazar, software engineer" width="100%">
+
+  <h1>Hi, I'm José Alejandro Salazar 👋</h1>
+  <p><b>Software engineer.</b> I build intelligent systems, automate processes and turn operational problems into software.</p>
+
+  <a href="https://neavy1.github.io/"><img src="https://img.shields.io/badge/Portfolio-neavy1.github.io-FFC145?style=for-the-badge&labelColor=0A0F1E" alt="Portfolio"></a>
+  <a href="mailto:neabyop@gmail.com"><img src="https://img.shields.io/badge/Email-neabyop%40gmail.com-FF6B57?style=for-the-badge&labelColor=0A0F1E" alt="Email"></a>
+</div>
+
+## About me
+
+- ⚙️ I turn repetitive work into systems that test and run themselves, so teams can focus on what matters.
+- 🤖 I designed and run **MiIA**, my personal AI agent: persistent memory, written rules, scheduled routines and human approval before anything leaves my machine.
+- 🧪 I'm automating QA for a business ERP: test plans, browser checks against staging and evidence for every change.
+- 🅰️ I work on large Angular front ends (AngularJS → Angular migration) for a SaaS product used by small businesses.
+- 🎓 Systems Engineering, class of 2026. Spanish (native) · English (B2).
+
+## How I work
+
+| Evidence over promises | Initiative with judgment | Clarity |
+|---|---|---|
+| Nothing is "done" without a test, a commit or a screenshot. | I propose with data and let the owner decide. | I explain technical things in plain words. |
+
+## Stack
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Claude](https://img.shields.io/badge/LLM%20agents-Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+## Featured projects
+
+| Project | What it does |
+|---|---|
+| [**Portfolio**](https://github.com/Neavy1/Neavy1.github.io) | My site as a night-to-dawn journey: 3D globe, animated project previews, no frameworks. [Live ↗](https://neavy1.github.io/) |
+| [**RTTS**](https://github.com/Neavy1/RTTS) | Android app that transcribes speech on the device, no cloud and no GPU. Kotlin. |
+| [**GestionQS**](https://github.com/Neavy1/GestionQS) | Multi-company inventory platform: items, stock and low-stock alerts in one place. |
+| [**InfinitoPolla**](https://github.com/Neavy1/InfinitoPolla) | World Cup prediction game built for a clothing brand: customers play, score points and talk about the brand. |
+
+## GitHub stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=Neavy1&show_icons=true&hide_border=true&bg_color=0A0F1E&title_color=FFC145&icon_color=2EC4B6&text_color=F4EFE6" alt="GitHub stats" height="165">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Neavy1&layout=compact&hide_border=true&bg_color=0A0F1E&title_color=FFC145&text_color=F4EFE6" alt="Top languages" height="165">
